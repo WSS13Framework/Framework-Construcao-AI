@@ -1,0 +1,6 @@
+# Dependencias de desenvolvimento
+pytest>=7.0
+
+# Observacao: os SDKs de LLM (openai, anthropic, etc.) sao OPCIONAIS.
+# Instale apenas o provider que voce for utilizar. O EchoProvider funciona
+# totalmente offline, sem nenhuma dependencia externa.

@@ -1,0 +1,20 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Cache de testes
+.pytest_cache/
+
+# Variáveis de ambiente
+.env
+
+# Artefatos de build/distribuição
+dist/
+build/
+*.egg-info/
